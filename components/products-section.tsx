@@ -1,0 +1,51 @@
+import Image from 'next/image'
+import Link from 'next/link'
+import { ArrowLeft } from 'lucide-react'
+import { featuredProducts } from '@/lib/site-data'
+import { SectionHeading } from '@/components/section-heading'
+
+export function ProductsSection() {
+  return (
+    <section id="products" className="scroll-mt-20 bg-card py-20">
+      <div className="mx-auto flex max-w-7xl flex-col gap-10 px-4 lg:px-8">
+        <SectionHeading
+          eyebrow="محصولات"
+          title="پرفروش‌ترین محصولات چاپی"
+          description="محبوب‌ترین سفارش‌های مشتریان ما؛ هر محصول با انتخاب جنس، گرماژ و خدمات تکمیلی دلخواه شما."
+        />
+        <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {featuredProducts.map((product) => (
+            <li key={product.title}>
+              <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl bg-background ring-1 ring-border transition-shadow focus-within:ring-primary hover:shadow-lg">
+                <div className="relative aspect-[4/3] overflow-hidden">
+                  <Image
+                    src={product.image || '/placeholder.svg'}
+                    alt={`نمونه چاپ ${product.title}`}
+                    fill
+                    sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                  <span className="absolute top-3 right-3 rounded-full bg-card/95 px-3 py-1 text-xs font-bold text-foreground">
+                    {product.from}
+                  </span>
+                </div>
+                <div className="flex flex-1 flex-col gap-2 p-5">
+                  <h3 className="text-xl font-extrabold text-foreground">{product.title}</h3>
+                  <p className="flex-1 leading-relaxed text-muted-foreground">{product.description}</p>
+                  <Link
+                    href={`/products/${product.slug}`}
+                    className="mt-2 flex w-fit items-center gap-1.5 text-sm font-bold text-primary outline-none after:absolute after:inset-0 hover:underline"
+                  >
+                    مشاهده جزئیات
+                    <span className="sr-only">{product.title}</span>
+                    <ArrowLeft className="size-4" aria-hidden="true" />
+                  </Link>
+                </div>
+              </article>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )
+}
