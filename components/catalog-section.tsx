@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import Image from 'next/image'
 import { Clock, FileText, Layers } from 'lucide-react'
 import { catalogCategories, catalogItems, type CatalogCategory } from '@/lib/site-data'
@@ -9,6 +9,13 @@ import { cn } from '@/lib/utils'
 
 export function CatalogSection() {
   const [active, setActive] = useState<CatalogCategory | 'all'>('all')
+
+  useEffect(() => {
+    if (window.matchMedia('(max-width: 639px)').matches) {
+      setActive('promo')
+    }
+  }, [])
+
   const items = active === 'all' ? catalogItems : catalogItems.filter((i) => i.category === active)
 
   return (
