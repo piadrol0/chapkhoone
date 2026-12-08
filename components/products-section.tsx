@@ -1,8 +1,8 @@
-import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowLeft } from 'lucide-react'
 import { featuredProducts } from '@/lib/site-data'
 import { SectionHeading } from '@/components/section-heading'
+import { ResponsiveImage } from '@/components/responsive-image'
 
 export function ProductsSection() {
   return (
@@ -18,7 +18,7 @@ export function ProductsSection() {
             <li key={product.title}>
               <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl bg-background ring-1 ring-border transition-shadow focus-within:ring-primary hover:shadow-lg">
                 <div className="relative aspect-[4/3] overflow-hidden">
-                  <Image
+                  <ResponsiveImage
                     src={product.image || '/placeholder.svg'}
                     alt={`نمونه چاپ ${product.title}`}
                     fill

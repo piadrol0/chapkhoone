@@ -32,7 +32,7 @@ export function ProductGallery({ image, title, from }: { image: string; title: s
                 </span>
             </div>
 
-            <div className="grid grid-cols-4 gap-2" role="group" aria-label="انتخاب نمای تصویر محصول">
+            <div className="grid grid-cols-4 gap-5" role="group" aria-label="انتخاب نمای تصویر محصول">
                 {views.map((view, index) => (
                     <button
                         key={view.label}
@@ -40,7 +40,7 @@ export function ProductGallery({ image, title, from }: { image: string; title: s
                         aria-label={view.label}
                         aria-pressed={selectedView === index}
                         onClick={() => setSelectedView(index)}
-                        className={`relative aspect-[4/3] cursor-pointer overflow-hidden rounded-xl ring-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 ${selectedView === index ? 'ring-primary' : 'ring-border hover:ring-muted-foreground'
+                        className={`relative aspect-[4/3] cursor-pointer overflow-hidden rounded-xl mt-2.5 ring-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 ${selectedView === index ? 'ring-primary' : 'ring-border hover:ring-muted-foreground'
                             }`}
                     >
                         <Image

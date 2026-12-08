@@ -33,13 +33,17 @@ export function ProductDetail({ product }: { product: FeaturedProduct }) {
                 خانه
               </Link>
             </li>
-            <ChevronLeft className="size-4" aria-hidden="true" />
+            <li aria-hidden="true">
+              <ChevronLeft className="size-4" />
+            </li>
             <li>
               <Link href="/#products" className="hover:text-foreground">
                 محصولات
               </Link>
             </li>
-            <ChevronLeft className="size-4" aria-hidden="true" />
+            <li aria-hidden="true">
+              <ChevronLeft className="size-4" />
+            </li>
             <li aria-current="page" className="font-bold text-foreground">
               {product.title}
             </li>

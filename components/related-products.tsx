@@ -1,6 +1,6 @@
-import Image from 'next/image'
 import Link from 'next/link'
 import { featuredProducts } from '@/lib/site-data'
+import { ResponsiveImage } from '@/components/responsive-image'
 
 export function RelatedProducts({ currentSlug }: { currentSlug: string }) {
   const others = featuredProducts.filter((p) => p.slug !== currentSlug).slice(0, 4)
@@ -17,7 +17,7 @@ export function RelatedProducts({ currentSlug }: { currentSlug: string }) {
                 className="group flex flex-col overflow-hidden rounded-2xl bg-background ring-1 ring-border transition-shadow hover:shadow-md"
               >
                 <div className="relative aspect-[4/3] overflow-hidden">
-                  <Image
+                  <ResponsiveImage
                     src={p.image || '/placeholder.svg'}
                     alt=""
                     fill
