@@ -3,10 +3,10 @@ import { catalogItems, contactInfo, navLinks } from '@/lib/site-data'
 import Image from 'next/image'
 export function SiteFooter() {
   const socialLinks = [
-    { label: 'تلگرام', href: 'https://t.me/chapnegar', image: '/images/telegram.svg', borderColor: '#1d93d2' },
+    { label: 'تلگرام', href: 'https://t.me/989101876181', image: '/images/telegram.svg', borderColor: '#1d93d2' },
     { label: 'واتساپ', href: contactInfo.whatsappHref, image: '/images/whatsapp.svg', borderColor: '#23b33a' },
-    { label: 'بله', href: 'https://ble.ir/chapnegar', image: '/images/bale.svg', borderColor: '#4cebb4' },
-    { label: 'ایتا', href: 'https://eitaa.com/chapnegar', image: '/images/eitaa.svg', borderColor: '#e37600' },
+    { label: 'بله', href: 'https://ble.ir/chapeatieh', image: '/images/bale.svg', borderColor: '#4cebb4' },
+    { label: 'ایتا', href: 'https://eitaa.com/chapeatieh', image: '/images/eitaa.svg', borderColor: '#e37600' },
     { label: 'اینستاگرام', href: 'https://instagram.com/atiehprint', image: '/images/instagram.svg', borderColor: '#c837ab' },
   ]
 
