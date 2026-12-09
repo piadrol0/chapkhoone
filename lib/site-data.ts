@@ -87,7 +87,7 @@ export const featuredProducts: FeaturedProduct[] = [
     slug: "packaging",
     title: "جعبه و بسته‌بندی",
     description: "جعبه مقوایی، کشویی و لوکس با طلاکوب و یووی موضعی",
-    image: "/images/box.webp",
+    image: "/images/Pepsi.PNG",
     from: "از ۵۰۰ عدد",
     intro:
       "بسته‌بندی اولین تجربه لمسی مشتری از برند شماست. از جعبه‌های ساده مقوایی تا جعبه‌های لوکس هاردباکس را طراحی، قالب‌سازی و تولید می‌کنیم.",
@@ -111,7 +111,7 @@ export const featuredProducts: FeaturedProduct[] = [
     slug: "shopping-bag",
     title: "شاپینگ بگ",
     description: "ساک دستی کرافت و گلاسه با دسته طنابی یا روبانی",
-    image: "/images/bag.webp",
+    image: "/images/Nami.PNG",
     from: "از ۵۰۰ عدد",
     intro:
       "شاپینگ بگ تبلیغی متحرک برای برند شماست. با کاغذ مقاوم و دسته‌های متنوع، ساکی می‌سازیم که هم زیباست و هم بارِ مشتری را تحمل می‌کند.",
