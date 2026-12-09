@@ -2,9 +2,9 @@ import Image from 'next/image'
 import { ArrowLeft, Headset } from 'lucide-react'
 
 const trust = [
-  { value: '+۳۰ سال', label: 'سابقه در بورس چاپ' },
+  { value: '+۲۰ سال', label: 'سابقه در بورس چاپ' },
   { value: '+۱۵۰', label: 'محصول چاپی' },
-  { value: 'رایگان', label: 'مشاوره و ماکت اولیه' },
+  { value: 'رایگان', label: 'مشاوره و کارشناسی   اولیه' },
 ]
 
 export function Hero() {

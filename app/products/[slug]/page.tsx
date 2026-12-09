@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const product = getProduct(slug)
   if (!product) return {}
   return {
-    title: `چاپ ${product.title} | چاپ‌نگار`,
+    title: `چاپ ${product.title} | چاپ آتیه`,
     description: product.intro,
   }
 }

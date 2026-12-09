@@ -7,7 +7,7 @@ export function SiteFooter() {
     { label: 'واتساپ', href: contactInfo.whatsappHref, image: '/images/whatsapp.svg', borderColor: '#23b33a' },
     { label: 'بله', href: 'https://ble.ir/chapnegar', image: '/images/bale.svg', borderColor: '#4cebb4' },
     { label: 'ایتا', href: 'https://eitaa.com/chapnegar', image: '/images/eitaa.svg', borderColor: '#e37600' },
-    { label: 'اینستاگرام', href: 'https://instagram.com/chapnegar', image: '/images/instagram.svg', borderColor: '#c837ab' },
+    { label: 'اینستاگرام', href: 'https://instagram.com/atiehprint', image: '/images/instagram.svg', borderColor: '#c837ab' },
   ]
 
   return (
@@ -77,7 +77,7 @@ export function SiteFooter() {
       </div>
       <div className="border-t border-secondary-foreground/10">
         <p className="mx-auto max-w-7xl px-4 py-5 text-sm text-secondary-foreground/60 lg:px-8">
-          © ۱۴۰۵ چاپخانه چاپ‌نگار. تمامی حقوق محفوظ است.
+          © ۱۴۰۵ چاپخانه چاپ آتیه. تمامی حقوق محفوظ است.
         </p>
       </div>
     </footer>
