@@ -6,6 +6,7 @@ import { MessageCircle, Phone } from 'lucide-react'
 import Image from 'next/image'
 import { contactInfo, experts } from '@/lib/site-data'
 import 'swiper/css'
+import SpotlightCard from '@/components/react-bits/spotlight-card'
 
 const avatarColors = [
   'bg-primary text-primary-foreground',
@@ -15,7 +16,7 @@ const avatarColors = [
 
 function ExpertCard({ expert, index }: { expert: (typeof experts)[number]; index: number }) {
   return (
-    <article className="flex h-full flex-col gap-5 rounded-2xl bg-background p-5 ring-1 ring-border ">
+    <SpotlightCard theme="light" spotlightColor="var(--primary)" intensity={0.16} className="flex h-full flex-col gap-5 rounded-2xl bg-background p-5 ring-1 ring-border">
       <div className="flex flex-1 items-center gap-4">
         <span
           className={`flex size-14 shrink-0 items-center justify-center overflow-hidden rounded-full ${avatarColors[index % avatarColors.length]}`}
@@ -49,7 +50,7 @@ function ExpertCard({ expert, index }: { expert: (typeof experts)[number]; index
           <span className="sr-only">با {expert.name}</span>
         </a>
       </div>
-    </article>
+    </SpotlightCard>
   )
 }
 

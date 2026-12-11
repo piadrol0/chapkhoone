@@ -1,4 +1,4 @@
-import Image from 'next/image'
+import { Hero3DCard } from './hero-3d-card'
 import { ArrowLeft, Headset } from 'lucide-react'
 
 const trust = [
@@ -56,17 +56,7 @@ export function Hero() {
         </div>
 
         <div className="relative">
-          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl shadow-xl ring-1 ring-border">
-            <Image
-              src="/images/hero-press.webp"
-              alt="دستگاه چاپ افست در حال چاپ برگه‌های رنگی"
-              fill
-              priority
-              sizes="(min-width: 1024px) 50vw, 100vw"
-              className="object-cover"
-            />
-          </div>
-          <div className="absolute -bottom-6 right-4 flex items-center gap-3 rounded-2xl bg-card p-4 shadow-lg ring-1 ring-border md:right-8">
+          <Hero3DCard />        <div className="absolute -bottom-6 right-4 flex items-center gap-3 rounded-2xl bg-card p-4 shadow-lg ring-1 ring-border md:right-8">
             <div className="flex flex-col gap-1" aria-hidden="true">
               <span className="h-2 w-16 rounded-full bg-primary" />
               <span className="h-2 w-12 rounded-full bg-ink-magenta" />

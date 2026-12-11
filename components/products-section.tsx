@@ -3,6 +3,7 @@ import { ArrowLeft } from 'lucide-react'
 import { featuredProducts } from '@/lib/site-data'
 import { SectionHeading } from '@/components/section-heading'
 import { ResponsiveImage } from '@/components/responsive-image'
+import SpotlightCard from '@/components/react-bits/spotlight-card'
 
 export function ProductsSection({ hideOnMobile = false }: { hideOnMobile?: boolean }) {
   return (
@@ -19,7 +20,7 @@ export function ProductsSection({ hideOnMobile = false }: { hideOnMobile?: boole
         <ul className="grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-3">
           {featuredProducts.map((product) => (
             <li key={product.title}>
-              <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl bg-background ring-1 ring-border transition-shadow focus-within:ring-primary hover:shadow-lg">
+              <SpotlightCard theme="light" spotlightColor="var(--primary)" intensity={0.22} className="group relative flex h-full flex-col overflow-hidden rounded-2xl bg-background p-0 ring-1 ring-border transition-shadow focus-within:ring-primary hover:shadow-lg">
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <ResponsiveImage
                     src={product.image || '/placeholder.svg'}
@@ -44,7 +45,7 @@ export function ProductsSection({ hideOnMobile = false }: { hideOnMobile?: boole
                     <ArrowLeft className="size-4" aria-hidden="true" />
                   </Link>
                 </div>
-              </article>
+              </SpotlightCard>
             </li>
           ))}
         </ul>

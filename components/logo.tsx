@@ -13,13 +13,13 @@ export function Logo({
   return (
     <a href="/" className={cn('flex items-center gap-2.5', className)} aria-label="چاپ آتیه - صفحه اصلی">
       {imageSrc ? (
-        <span className="relative size-14  shrink-0 overflow-hidden rounded-lg" aria-hidden="true">
+        <span className="relative size-22  shrink-0 overflow-hidden rounded-lg" aria-hidden="true">
           <Image
             src={imageSrc}
             alt=""
             width={1786}
             height={2526}
-            className="absolute left-1/2 top-1/2 w-[60px] max-w-none -translate-x-1/2 -translate-y-1/2"
+            className="absolute left-1/2 top-1/2 w-24 max-w-none -translate-x-1/2 -translate-y-1/2"
           />
         </span>
       ) : (

@@ -5,9 +5,10 @@ import { SectionHeading } from '@/components/section-heading'
 
 const brandLogos = [
   { src: '/images/cocacola.svg', alt: 'Coca-Cola', title: 'Coca-Cola' },
-  { src: '/images/amazon.svg', alt: 'Amazon', title: 'Amazon' },
-  { src: '/images/bmw.svg', alt: 'BMW', title: 'BMW' },
-  {src: '/images/ps5.svg', alt: 'PS5', title: 'PS5' },
+  { src: '/images/PepsiLogo.png', alt: 'Pepsi', title: 'Pepsi' },
+  { src: '/images/Nami.webp', alt: 'Nami', title: 'Nami Khodro' },
+  {src: '/images/jojo.png', alt: 'JOJO', title: 'Jojo' },
+  { node: <img src="/images/sadad.svg" alt="Sadad" className="flex flex-col mb-4 h-10 w-auto  object-contain" />, title: 'Sadad' },
 ]
 
 const repeatedBrandLogos = [...brandLogos, ...brandLogos, ...brandLogos]
@@ -27,12 +28,12 @@ export function PrintSamplesLoop() {
           speed={60}
           direction="left"
           logoHeight={72}
-          gap={40}
+          gap={70}
           labels="below"
           scaleOnHover
           pauseOnHover={false}
-          intro={false}
-          ariaLabel="لوگوهای Coca-Cola، Amazon و BMW"
+          intro={true}
+          ariaLabel="لوگوهای Coca-Cola، Pepsi و Namikhodro"
           style={{
             direction: 'ltr',
             '--logoloop-logoHeight': 'clamp(48px, 12vw, 72px)',

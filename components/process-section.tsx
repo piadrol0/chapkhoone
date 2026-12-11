@@ -1,18 +1,50 @@
 import { processSteps } from '@/lib/site-data'
+import Topography from '@/components/Topography'
 
 const toFa = (n: number) => n.toLocaleString('fa-IR')
 
 export function ProcessSection() {
   return (
-    <section id="process" className="scroll-mt-20 bg-secondary py-12 text-secondary-foreground">
-      <div className="mx-auto flex max-w-7xl flex-col gap-8 px-4 lg:px-8">
-        <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
+    <section
+      id="process"
+      className="relative  isolate h-[620px] scroll-mt-20 overflow-hidden bg-secondary text-secondary-foreground sm:h-[420px]"
+    >
+      <Topography
+        className="z-0"
+        style={{ position: 'absolute', inset: 0, width: '100%', height: '100%' }}
+        color="#00afb3"
+        lineCount={28}
+        lineWidth={2.2}
+        majorLines
+        elevation={15}
+        foreground={0.55}
+        scale={1.15}
+        detail={1.45}
+        tilt={38}
+        speed={0.12}
+        direction="left"
+        morph={0.35}
+        glow={0.35}
+        fog={0.45}
+        brightness={0.75}
+        opacity={0.4}
+        mouseInteraction
+        hoverEffect="trace"
+        mouseRadius={1.4}
+        mouseStrength={0.45}
+        clickEffect="pulse"
+        markers="dots"
+        intro
+      />
+      <div className="absolute inset-0 z-[1] bg-secondary/55" aria-hidden="true" />
+      <div className="absolute inset-0 z-10 mx-auto flex w-full max-w-7xl flex-col items-center justify-center gap-6 px-4 text-center sm:gap-8 lg:px-8">
+        <div className="flex flex-col items-center justify-center gap-2">
           <h2 className="text-2xl font-extrabold text-balance">مراحل چاپ سفارش</h2>
           <p className="text-sm text-secondary-foreground/70">از مشاوره تا تحویل، در ۷ گام</p>
         </div>
-        <ol className="grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-4 lg:grid-cols-7">
+        <ol className="grid grid-cols-2 place-items-stretch gap-x-4 gap-y-6 text-center sm:grid-cols-4 lg:grid-cols-7">
           {processSteps.map((step, i) => (
-            <li key={step.title} className="flex flex-col gap-2 border-t-2 border-secondary-foreground/15 pt-3">
+            <li key={step.title} className="flex flex-col items-center gap-2 border-t-2 border-secondary-foreground/15 pt-3">
               <span className="text-sm font-black text-ink-yellow">{toFa(i + 1)}</span>
               <h3 className="text-sm font-bold leading-relaxed">{step.title}</h3>
             </li>
