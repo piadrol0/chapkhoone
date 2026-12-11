@@ -7,7 +7,7 @@ const brandLogos = [
   { src: '/images/cocacola.svg', alt: 'Coca-Cola', title: 'Coca-Cola' },
   { src: '/images/PepsiLogo.png', alt: 'Pepsi', title: 'Pepsi' },
   { src: '/images/Nami.webp', alt: 'Nami', title: 'Nami Khodro' },
-  {src: '/images/jojo.png', alt: 'JOJO', title: 'Jojo' },
+  {src: '/images/Jojo.png', alt: 'JOJO', title: 'Jojo' },
   { node: <img src="/images/sadad.svg" alt="Sadad" className="flex flex-col mb-4 h-10 w-auto  object-contain" />, title: 'Sadad' },
 ]
 
