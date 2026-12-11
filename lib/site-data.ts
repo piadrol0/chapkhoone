@@ -27,6 +27,7 @@ export type FeaturedProduct = {
   title: string;
   description: string;
   image: string;
+  galleryImages: [string, string, string, string];
   from: string;
   intro: string;
   specs: { label: string; value: string }[];
@@ -41,6 +42,7 @@ export const featuredProducts: FeaturedProduct[] = [
     title: "کاتالوگ",
     description: "سیمی، منگنه‌ای و چسب گرم در قطع A4، A5 و خشتی",
     image: "/images/catalog.webp",
+    galleryImages: ["/images/catalog.webp", "/images/brochure.webp", "/images/office-set.webp", "/images/calendar.webp"],
     from: "از ۵۰۰ عدد",
     intro:
       "کاتالوگ معرف کامل برند و محصولات شماست. با انتخاب کاغذ مناسب، صحافی حرفه‌ای و جلدی متمایز، کاتالوگی می‌سازیم که مشتری دوست دارد نگهش دارد.",
@@ -70,6 +72,7 @@ export const featuredProducts: FeaturedProduct[] = [
     title: "بروشور",
     description: "دولت، سه‌لت و آکاردئونی با برش و خط‌تای اختصاصی",
     image: "/images/brochure.jpg",
+    galleryImages: ["/images/brochure.jpg", "/images/catalog.webp", "/images/labels.webp", "/images/bag.webp"],
     from: "از ۵۰۰ عدد",
     intro:
       "بروشور ابزاری کم‌هزینه و موثر برای معرفی خدمات است. انواع تاخوردگی و برش اختصاصی را با دقت چاپ افست اجرا می‌کنیم.",
@@ -88,6 +91,7 @@ export const featuredProducts: FeaturedProduct[] = [
     title: "جعبه و بسته‌بندی",
     description: "جعبه مقوایی، کشویی و لوکس با طلاکوب و یووی موضعی",
     image: "/images/Pepsi.PNG",
+    galleryImages: ["/images/Pepsi.PNG", "/images/box.webp", "/images/bag.webp", "/images/calendar.webp"],
     from: "از ۵۰۰ عدد",
     intro:
       "بسته‌بندی اولین تجربه لمسی مشتری از برند شماست. از جعبه‌های ساده مقوایی تا جعبه‌های لوکس هاردباکس را طراحی، قالب‌سازی و تولید می‌کنیم.",
@@ -112,6 +116,7 @@ export const featuredProducts: FeaturedProduct[] = [
     title: "شاپینگ بگ",
     description: "ساک دستی کرافت و گلاسه با دسته طنابی یا روبانی",
     image: "/images/Nami.PNG",
+    galleryImages: ["/images/Nami.PNG", "/images/bag.webp", "/images/catalog.webp", "/images/office-set.webp"],
     from: "از ۵۰۰ عدد",
     intro:
       "شاپینگ بگ تبلیغی متحرک برای برند شماست. با کاغذ مقاوم و دسته‌های متنوع، ساکی می‌سازیم که هم زیباست و هم بارِ مشتری را تحمل می‌کند.",
@@ -130,6 +135,7 @@ export const featuredProducts: FeaturedProduct[] = [
     title: "ست اداری",
     description: "سربرگ، پاکت، کارت ویزیت و فولدر با هویت یکپارچه",
     image: "/images/office-set.jpg",
+    galleryImages: ["/images/office-set.jpg", "/images/catalog.webp", "/images/notebook.jpeg", "/images/calendar.webp"],
     from: "از ۱۰۰۰ عدد",
     intro:
       "ست اداری یکپارچه، تصویری حرفه‌ای و منسجم از سازمان شما می‌سازد. همه اقلام را با رنگ دقیق برند و کیفیت یکسان چاپ می‌کنیم.",
@@ -153,6 +159,7 @@ export const featuredProducts: FeaturedProduct[] = [
     title: "لیبل و برچسب",
     description: "لیبل کاغذی و PVC مقاوم در برابر رطوبت و حرارت",
     image: "/images/labels.jpg",
+    galleryImages: ["/images/labels.jpg", "/images/brochure.webp", "/images/office-set.webp", "/images/calendar.webp"],
     from: "از ۱۰۰۰ عدد",
     intro:
       "لیبل‌های کاغذی و PVC را در فرم‌های رول و شیت، با برش قالب دلخواه و مقاومت بالا در برابر رطوبت و حرارت تولید می‌کنیم.",
@@ -171,6 +178,7 @@ export const featuredProducts: FeaturedProduct[] = [
     title: "پوستر",
     description: "چاپ پوستر تبلیغاتی در ابعاد متنوع با کاغذ گلاسه",
     image: "/images/brochure.webp",
+    galleryImages: ["/images/brochure.webp", "/images/catalog.webp", "/images/labels.webp", "/images/notebook.jpeg"],
     from: "از ۵۰۰ عدد",
     intro:
       "پوستر راهی موثر برای معرفی محصولات، خدمات و رویدادهاست. چاپ در ابعاد موردنیاز و با کاغذ گلاسه انجام می‌شود.",
@@ -189,6 +197,7 @@ export const featuredProducts: FeaturedProduct[] = [
     title: "تقویم رومیزی",
     description: "تقویم رومیزی اختصاصی با پایه مقوایی و صفحات رنگی",
     image: "/images/calendar.jpg",
+    galleryImages: ["/images/calendar.jpg", "/images/notebook.jpeg", "/images/catalog.webp", "/images/office-set.webp"],
     from: "از ۵۰۰ عدد",
     intro:
       "تقویم رومیزی با چاپ اختصاصی، نام برند شما را در طول سال پیش چشم مخاطبان نگه می‌دارد. طرح، تعداد برگ‌ها و پایه متناسب با سفارش شما آماده می‌شود.",
@@ -207,6 +216,7 @@ export const featuredProducts: FeaturedProduct[] = [
     title: "دفتر یادداشت",
     description: "دفتر یادداشت تبلیغاتی با جلد اختصاصی و صحافی متنوع",
     image: "/images/notebook.jpeg",
+    galleryImages: ["/images/notebook.jpeg", "/images/catalog.webp", "/images/office-set.webp", "/images/brochure.webp"],
     from: "از ۵۰۰ عدد",
     intro:
       "دفتر یادداشت اختصاصی، هدیه‌ای کاربردی برای مشتریان و همکاران است. جلد و صفحات داخلی با هویت بصری برند شما چاپ می‌شوند.",

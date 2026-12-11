@@ -16,24 +16,24 @@ export function ProcessSection() {
         lineCount={28}
         lineWidth={2.2}
         majorLines
-        elevation={15}
+        elevation={10}
         foreground={0.55}
-        scale={1.15}
-        detail={1.45}
+        scale={1.5}
+        detail={0.1}
         tilt={38}
         speed={0.12}
         direction="left"
         morph={0.35}
         glow={0.35}
         fog={0.45}
-        brightness={0.75}
-        opacity={0.4}
-        mouseInteraction
-        hoverEffect="trace"
+        brightness={1}
+        opacity={0.8}
+        mouseInteraction={true}
+        hoverEffect="light"
         mouseRadius={1.4}
         mouseStrength={0.45}
         clickEffect="pulse"
-        markers="dots"
+        markers="plus"
         intro
       />
       <div className="absolute inset-0 z-[1] bg-secondary/55" aria-hidden="true" />

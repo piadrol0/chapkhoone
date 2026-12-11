@@ -51,7 +51,7 @@ export function ProductDetail({ product }: { product: FeaturedProduct }) {
         </nav>
 
         <div className="grid gap-10 lg:grid-cols-2">
-          <ProductGallery image={product.image} title={product.title} from={product.from} />
+          <ProductGallery images={product.galleryImages} title={product.title} from={product.from} />
 
           <div className="flex flex-col gap-8">
             <div className="flex flex-col gap-3">

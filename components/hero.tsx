@@ -1,9 +1,10 @@
 import { Hero3DCard } from './hero-3d-card'
 import { ArrowLeft, Headset } from 'lucide-react'
+import CountUp from './CountUpProps'
 
 const trust = [
-  { value: '+۲۰ سال', label: 'سابقه در بورس چاپ' },
-  { value: '+۱۵۰', label: 'محصول چاپی' },
+  { count: 20, suffix: " سال", label: "سابقه در بورس چاپ" },
+  { count: 150, suffix: " عدد", label: "محصول چاپی" },
   { value: 'رایگان', label: 'مشاوره و کارشناسی   اولیه' },
 ]
 
@@ -49,7 +50,21 @@ export function Hero() {
             {trust.map((item) => (
               <div key={item.label} className="flex flex-col gap-1">
                 <dt className="text-sm text-muted-foreground">{item.label}</dt>
-                <dd className="text-xl font-extrabold text-foreground md:text-2xl">{item.value}</dd>
+                <dd className="text-xl font-extrabold text-foreground md:text-2xl">
+                  {item.count !== undefined ? (
+                    <bdi dir="rtl" className="inline-flex flex-row-reverse">
+                      <CountUp
+                        to={item.count}
+                        prefix="+"
+                        suffix={item.suffix}
+                        duration={2}
+                        trigger="view"
+                      />
+                    </bdi>
+                  ) : (
+                    item.value
+                  )}
+                </dd>
               </div>
             ))}
           </dl>

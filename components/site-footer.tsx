@@ -64,7 +64,7 @@ export function SiteFooter() {
                     aria-label={label}
                     title={label}
                     style={{ "--social-color": borderColor } as React.CSSProperties}
-                    className="flex size-11 items-center justify-center rounded-full border border-blue-950 hover:border-[var(--social-color)] text-secondary-foreground transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-yellow"
+                    className="flex size-11 items-center justify-center rounded-full border border-transparent hover:border-[var(--social-color)] text-secondary-foreground transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-yellow"
 
                   >
                     <Image src={image} alt="" width={24} height={24} className="size-6 object-contain" />
