@@ -1,6 +1,5 @@
 import { processSteps } from '@/lib/site-data'
 import Topography from '@/components/Topography'
-import ScrollStack, { ScrollStackItem } from '@/components/react-bits/scroll-stack'
 
 const toFa = (n: number) => n.toLocaleString('fa-IR')
 
@@ -8,7 +7,7 @@ export function ProcessSection() {
   return (
     <section
       id="process"
-      className="relative isolate scroll-mt-20 overflow-hidden bg-secondary py-12 text-secondary-foreground"
+      className="relative  isolate h-[620px] scroll-mt-20 overflow-hidden bg-secondary text-secondary-foreground sm:h-[420px]"
     >
       <Topography
         className="z-0"
@@ -38,32 +37,19 @@ export function ProcessSection() {
         intro
       />
       <div className="absolute inset-0 z-[1] bg-secondary/55" aria-hidden="true" />
-      <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-col items-center gap-6 px-4 text-center sm:gap-8 lg:px-8">
+      <div className="absolute inset-0 z-10 mx-auto flex w-full max-w-7xl flex-col items-center justify-center gap-6 px-4 text-center sm:gap-8 lg:px-8">
         <div className="flex flex-col items-center justify-center gap-2">
           <h2 className="text-2xl font-extrabold text-balance">مراحل چاپ سفارش</h2>
           <p className="text-sm text-secondary-foreground/70">از مشاوره تا تحویل، در ۷ گام</p>
         </div>
-        <ScrollStack
-          useWindowScroll
-          className="w-full max-w-2xl text-right"
-          itemDistance={90}
-          itemStackDistance={18}
-          stackPosition="20%"
-          baseScale={0.92}
-          itemScale={0.035}
-          tiltAmount={1.5}
-          smoothScroll={false}
-        >
+        <ol className="grid grid-cols-2 place-items-stretch gap-x-4 gap-y-6 text-center sm:grid-cols-4 lg:grid-cols-7">
           {processSteps.map((step, i) => (
-            <ScrollStackItem
-              key={step.title}
-              itemClassName="h-44 border border-white/15 bg-secondary/95 p-6 text-secondary-foreground backdrop-blur-md sm:h-40"
-            >
+            <li key={step.title} className="flex flex-col items-center gap-2 border-t-2 border-secondary-foreground/15 pt-3">
               <span className="text-sm font-black text-ink-yellow">{toFa(i + 1)}</span>
-              <h3 className="mt-3 text-lg font-bold leading-relaxed">{step.title}</h3>
-            </ScrollStackItem>
+              <h3 className="text-sm font-bold leading-relaxed">{step.title}</h3>
+            </li>
           ))}
-        </ScrollStack>
+        </ol>
       </div>
     </section>
   )
