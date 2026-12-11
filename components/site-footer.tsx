@@ -76,9 +76,23 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-secondary-foreground/10">
-        <p className="mx-auto max-w-7xl px-4 py-5 text-sm text-secondary-foreground/60 lg:px-8">
-          © ۱۴۰۵ چاپخانه چاپ آتیه. تمامی حقوق محفوظ است.
-        </p>
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 py-5 text-sm sm:flex-row lg:px-8">
+          <p className="text-secondary-foreground/60">
+            © ۱۴۰۵ چاپخانه چاپ آتیه. تمامی حقوق محفوظ است.
+          </p>
+
+
+
+          <a
+            href="https://portfolio-mu-tawny-26.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-bold text-secondary-foreground/60 transition-colors hover:text-ink-yellow"
+          >
+            ™Piadrol
+          </a>
+
+        </div>
       </div>
     </footer>
   )

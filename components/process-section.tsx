@@ -1,5 +1,7 @@
 import { processSteps } from '@/lib/site-data'
 import Topography from '@/components/Topography'
+import SoftAurora from './SoftAuroraProps'
+import Prism from './SoftAuroraProps'
 
 const toFa = (n: number) => n.toLocaleString('fa-IR')
 
@@ -12,30 +14,32 @@ export function ProcessSection() {
       <Topography
         className="z-0"
         style={{ position: 'absolute', inset: 0, width: '100%', height: '100%' }}
-        color="#00afb3"
-        lineCount={28}
-        lineWidth={2.2}
+        color="#03B0B5"
+        lineCount={22}
+        lineWidth={1.2}
         majorLines
-        elevation={10}
+        elevation={1}
         foreground={0.55}
-        scale={1.5}
-        detail={0.1}
-        tilt={38}
-        speed={0.12}
-        direction="left"
-        morph={0.35}
+        scale={1}
+        detail={0.35}
+        tilt={32}
+        speed={0.25}
+        direction="forward"
+        morph={0.2}
         glow={0.35}
-        fog={0.45}
+        fog={0.35}
         brightness={1}
         opacity={0.8}
         mouseInteraction={true}
         hoverEffect="light"
-        mouseRadius={1.4}
-        mouseStrength={0.45}
+        mouseRadius={1.0}
+        mouseStrength={0.6}
         clickEffect="pulse"
         markers="plus"
         intro
       />
+
+
       <div className="absolute inset-0 z-[1] bg-secondary/55" aria-hidden="true" />
       <div className="absolute inset-0 z-10 mx-auto flex w-full max-w-7xl flex-col items-center justify-center gap-6 px-4 text-center sm:gap-8 lg:px-8">
         <div className="flex flex-col items-center justify-center gap-2">
