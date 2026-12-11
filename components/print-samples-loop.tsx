@@ -8,7 +8,7 @@ const brandLogos = [
   { src: '/images/PepsiLogo.png', alt: 'Pepsi', title: 'Pepsi' },
   { src: '/images/Nami.webp', alt: 'Nami', title: 'Nami Khodro' },
   {src: '/images/Jojo.png', alt: 'JOJO', title: 'Jojo' },
-  { node: <img src="/images/sadad.svg" alt="Sadad" className="flex flex-col mb-4 h-10 w-auto  object-contain" />, title: 'Sadad' },
+  { node: <img src="/images/sadad.svg" alt="Sadad" className="block mb-4 h-[clamp(22px,6vw,40px)] w-auto object-contain" />, title: 'Sadad' },
 ]
 
 const repeatedBrandLogos = [...brandLogos, ...brandLogos, ...brandLogos]
