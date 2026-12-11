@@ -3,6 +3,7 @@
 import { Autoplay } from 'swiper/modules'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import { MessageCircle, Phone } from 'lucide-react'
+import Image from 'next/image'
 import { contactInfo, experts } from '@/lib/site-data'
 import 'swiper/css'
 
@@ -17,10 +18,10 @@ function ExpertCard({ expert, index }: { expert: (typeof experts)[number]; index
     <article className="flex h-full flex-col gap-5 rounded-2xl bg-background p-5 ring-1 ring-border ">
       <div className="flex flex-1 items-center gap-4">
         <span
-          className={`flex size-14 shrink-0 items-center justify-center rounded-full text-lg font-black ${avatarColors[index % avatarColors.length]}`}
+          className={`flex size-14 shrink-0 items-center justify-center overflow-hidden rounded-full ${avatarColors[index % avatarColors.length]}`}
           aria-hidden="true"
         >
-          {expert.initials}
+          <Image src="/images/icon.svg" alt="" width={40} height={40} className="size-10 object-contain" />
         </span>
         <div className="flex flex-col gap-0.5">
           <p className="font-extrabold text-foreground">{expert.name}</p>
