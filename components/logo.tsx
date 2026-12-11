@@ -31,10 +31,10 @@ export function Logo({
         </span>
       )}
       <span className="flex flex-col leading-tight">
-        <span className={cn('text-lg font-extrabold', inverted ? 'text-secondary-foreground' : 'text-foreground')}>
+        <span className={cn('text-lg font-extrabold', inverted ? 'text-white' : 'text-black')}>
           چاپ آتیه
         </span>
-        <span className={cn('text-xs', inverted ? 'text-secondary-foreground/70' : 'text-muted-foreground')}>
+        <span className={cn('text-xs', inverted ? 'text-white' : 'text-black')}>
           چاپ افست و تبلیغات
         </span>
       </span>

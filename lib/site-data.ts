@@ -69,7 +69,7 @@ export const featuredProducts: FeaturedProduct[] = [
     slug: "brochure",
     title: "بروشور",
     description: "دولت، سه‌لت و آکاردئونی با برش و خط‌تای اختصاصی",
-    image: "/images/brochure.webp",
+    image: "/images/brochure.jpg",
     from: "از ۵۰۰ عدد",
     intro:
       "بروشور ابزاری کم‌هزینه و موثر برای معرفی خدمات است. انواع تاخوردگی و برش اختصاصی را با دقت چاپ افست اجرا می‌کنیم.",
@@ -129,7 +129,7 @@ export const featuredProducts: FeaturedProduct[] = [
     slug: "office-set",
     title: "ست اداری",
     description: "سربرگ، پاکت، کارت ویزیت و فولدر با هویت یکپارچه",
-    image: "/images/office-set.webp",
+    image: "/images/office-set.jpg",
     from: "از ۱۰۰۰ عدد",
     intro:
       "ست اداری یکپارچه، تصویری حرفه‌ای و منسجم از سازمان شما می‌سازد. همه اقلام را با رنگ دقیق برند و کیفیت یکسان چاپ می‌کنیم.",
@@ -152,7 +152,7 @@ export const featuredProducts: FeaturedProduct[] = [
     slug: "labels",
     title: "لیبل و برچسب",
     description: "لیبل کاغذی و PVC مقاوم در برابر رطوبت و حرارت",
-    image: "/images/labels.webp",
+    image: "/images/labels.jpg",
     from: "از ۱۰۰۰ عدد",
     intro:
       "لیبل‌های کاغذی و PVC را در فرم‌های رول و شیت، با برش قالب دلخواه و مقاومت بالا در برابر رطوبت و حرارت تولید می‌کنیم.",

@@ -15,8 +15,8 @@ export function SiteFooter() {
       <div className="cmyk-bar h-1.5" aria-hidden="true" />
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <div className="flex flex-col gap-4">
-          <Logo inverted />
-          <p className="leading-relaxed text-secondary-foreground/70">
+          <Logo imageSrc="/images/atie.png" inverted />
+          <p className="leading-relaxed  text-secondary-foreground/70">
             ارائه تمام خدمات طراحی و چاپ افست اختصاصی با قیمت مناسب، کیفیت تضمینی و تحویل سریع.
           </p>
         </div>
