@@ -14,13 +14,13 @@ const repeatedBrandLogos = [...brandLogos, ...brandLogos, ...brandLogos]
 
 export function PrintSamplesLoop() {
   return (
-    <section className="bg-card py-12 md:py-16">
+    <section className="bg-card py-15! md:py-16">
       <div className="mx-auto flex max-w-7xl flex-col gap-8 px-4 lg:px-8">
         <SectionHeading
           eyebrow="همکاری با برندهای برتر"
           title="نمونه‌های چاپی ما"
           description=""
-          className="items-center text-center"
+          className=" text-right py-2 my-2 "
         />
         <LogoLoop
           logos={repeatedBrandLogos}

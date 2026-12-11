@@ -11,7 +11,7 @@ export function ContactSection() {
   ]
 
   return (
-    <section id="contact" className="scroll-mt-20 bg-card py-20">
+    <section id="contact" className="scroll-mt-20 bg-card pb-20 pt-12">
       <div className="mx-auto flex max-w-7xl flex-col gap-10 px-4 lg:px-8">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <SectionHeading
