@@ -14,7 +14,7 @@ const repeatedBrandLogos = [...brandLogos, ...brandLogos, ...brandLogos]
 
 export function PrintSamplesLoop() {
   return (
-    <section className="bg-card py-15! md:py-16">
+    <section className="bg-card py-8! md:py-16 ">
       <div className="mx-auto flex max-w-7xl flex-col gap-8 px-4 lg:px-8">
         <SectionHeading
           eyebrow="همکاری با برندهای برتر"
@@ -33,7 +33,11 @@ export function PrintSamplesLoop() {
           pauseOnHover={false}
           intro={false}
           ariaLabel="لوگوهای Coca-Cola، Amazon و BMW"
-          style={{ direction: 'ltr' }}
+          style={{
+            direction: 'ltr',
+            '--logoloop-logoHeight': 'clamp(48px, 12vw, 72px)',
+            '--logoloop-gap': 'clamp(20px, 6vw, 40px)',
+          } as React.CSSProperties}
         />
       </div>
     </section>
