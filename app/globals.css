@@ -37,29 +37,30 @@
 
 :root {
   color-scheme: light;
-  /* Paper */
-  --background: oklch(0.975 0.004 250);
-  /* Key ink (deep navy-black) */
-  --foreground: oklch(0.22 0.04 262);
+  /* White paper with warm, print inspired ink tones */
+  --background: oklch(0.99 0.004 85);
+  /* Charcoal drawn from the logo's lettering */
+  --foreground: oklch(0.23 0.012 55);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.22 0.04 262);
+  --card-foreground: oklch(0.23 0.012 55);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.22 0.04 262);
-  /* Process blue */
-  --primary: oklch(0.45 0.15 255);
+  --popover-foreground: oklch(0.23 0.012 55);
+  /* Teal from the logo, darkened slightly for readable buttons and links */
+  --primary: oklch(0.52 0.12 190);
   --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.22 0.04 262);
+  --secondary: oklch(0.29 0.012 55);
   --secondary-foreground: oklch(1 0 0);
-  --muted: oklch(0.94 0.006 250);
-  --muted-foreground: oklch(0.45 0.025 260);
-  --accent: oklch(0.93 0.03 255);
-  --accent-foreground: oklch(0.3 0.1 258);
-  --ink-magenta: oklch(0.6 0.23 355);
-  --ink-yellow: oklch(0.88 0.17 95);
+  --muted: oklch(0.96 0.008 80);
+  --muted-foreground: oklch(0.48 0.012 55);
+  --accent: oklch(0.94 0.035 190);
+  --accent-foreground: oklch(0.34 0.075 190);
+  /* Copper outline in the logo and a soft paper gold for occasional highlights */
+  --ink-magenta: oklch(0.59 0.11 55);
+  --ink-yellow: oklch(0.88 0.09 78);
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.9 0.008 255);
-  --input: oklch(0.88 0.01 255);
-  --ring: oklch(0.45 0.15 255);
+  --border: oklch(0.91 0.012 75);
+  --input: oklch(0.87 0.015 75);
+  --ring: oklch(0.52 0.12 190);
   --radius: 0.75rem;
 }
 
