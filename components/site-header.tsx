@@ -16,7 +16,7 @@ export function SiteHeader() {
               {navLinks.map((link) => (
                 <li key={link.href}>
                   <a
-                    href={link.href}
+                    href={link.label === 'محصولات' ? '/#products' : link.href}
                     className="rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
                   >
                     {link.label}

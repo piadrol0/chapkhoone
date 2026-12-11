@@ -14,7 +14,7 @@ export const contactInfo = {
 };
 
 export const navLinks = [
-  { href: "/#products", label: "محصولات" },
+  { href: "/products", label: "محصولات" },
   { href: "/#catalog", label: "کاتالوگ" },
   { href: "/#process", label: "مراحل چاپ" },
   { href: "/#expert", label: "کارشناس" },

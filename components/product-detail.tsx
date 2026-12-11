@@ -37,7 +37,7 @@ export function ProductDetail({ product }: { product: FeaturedProduct }) {
               <ChevronLeft className="size-4" />
             </li>
             <li>
-              <Link href="/#products" className="hover:text-foreground">
+              <Link href="/products" className="hover:text-foreground">
                 محصولات
               </Link>
             </li>

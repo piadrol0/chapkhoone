@@ -1,5 +1,6 @@
 import { SiteHeader } from '@/components/site-header'
 import { Hero } from '@/components/hero'
+import { PrintSamplesLoop } from '@/components/print-samples-loop'
 import { ProductsSection } from '@/components/products-section'
 import { CatalogSection } from '@/components/catalog-section'
 import { ProcessSection } from '@/components/process-section'
@@ -15,11 +16,12 @@ export default function Home() {
       <SiteHeader />
       <main>
         <Hero />
-        <ProductsSection />
+        <ProductsSection hideOnMobile />
         <CatalogSection />
         <ProcessSection />
         <ExpertSection />
         <FaqSection />
+        <PrintSamplesLoop />
         <ContactSection />
       </main>
       <SiteFooter />

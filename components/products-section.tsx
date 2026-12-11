@@ -4,9 +4,12 @@ import { featuredProducts } from '@/lib/site-data'
 import { SectionHeading } from '@/components/section-heading'
 import { ResponsiveImage } from '@/components/responsive-image'
 
-export function ProductsSection() {
+export function ProductsSection({ hideOnMobile = false }: { hideOnMobile?: boolean }) {
   return (
-    <section id="products" className="scroll-mt-20 bg-card py-20">
+    <section
+      id="products"
+      className={`scroll-mt-20 bg-card py-20${hideOnMobile ? ' hidden lg:block' : ''}`}
+    >
       <div className="mx-auto flex max-w-7xl flex-col gap-10 px-4 lg:px-8">
         <SectionHeading
           eyebrow="محصولات"
