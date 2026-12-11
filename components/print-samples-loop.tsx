@@ -7,6 +7,7 @@ const brandLogos = [
   { src: '/images/cocacola.svg', alt: 'Coca-Cola', title: 'Coca-Cola' },
   { src: '/images/amazon.svg', alt: 'Amazon', title: 'Amazon' },
   { src: '/images/bmw.svg', alt: 'BMW', title: 'BMW' },
+  {src: '/images/ps5.svg', alt: 'PS5', title: 'PS5' },
 ]
 
 const repeatedBrandLogos = [...brandLogos, ...brandLogos, ...brandLogos]
